@@ -67,9 +67,9 @@
         <h1>Welcome to Mahsere.com</h1>
         <nav>
             <a href="{{ url_for('predict_datapoint') }}">الرئيسية</a>
-            <a href="#">من نحن</a>
-            <a href="#">الخدمات</a>
-            <a href="#">اتصل بنا</a>
+            <a href="{{ url_for('about') }}">من نحن</a>
+            <a href="{{ url_for('services') }}">الخدمات</a>
+            <a href="{{ url_for('contact') }}">اتصل بنا</a>
         </nav>
     </header>
 

@@ -1,0 +1,86 @@
+<!--<h1> Welcome to the Home Page </h1>-->
+
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة الرئيسية</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            padding: 40px;
+            background-color: rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        nav {
+            margin: 20px 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ffd700;
+            margin: 0 15px;
+            font-size: 1.2em;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        main {
+            padding: 50px;
+        }
+
+        main h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background-color: rgba(0,0,0,0.5);
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Mahsere.com</h1>
+        <nav>
+            <a href="{{ url_for('predict_datapoint') }}">الرئيسية</a>
+            <a href="#">من نحن</a>
+            <a href="#">الخدمات</a>
+            <a href="#">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>هذه هي صفحة البداية 🎉</h2>
+        <p>تم إنشاء هذه الصفحة باستخدام Flask و HTML.</p>
+        <h1>MOHAMMED ALMAHSERE</h1>
+    </main>
+
+    <footer>
+        &copy; 2025 جميع الحقوق محفوظة
+    </footer>
+</body>
+</html>
